@@ -123,5 +123,30 @@
     "outcome_pct": 4.7,
     "resolved_at": "2026-11-24T20:34:52.515473+00:00",
     "notes": ""
+  },
+  {
+    "id": "fad38dd2",
+    "logged_at": "2026-11-29T10:57:04.152818+00:00",
+    "market": "CRYPTO",
+    "symbol": "HEI/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 0.085614,
+    "entry_high": 0.085786,
+    "stop": 0.081479,
+    "targets": [
+      0.092134,
+      0.098568
+    ],
+    "tp1": 0.092134,
+    "tp2": 0.098568,
+    "rr": 3.05,
+    "expected_pct": 15.0,
+    "confidence": 82,
+    "setup": "Momentum rally: +5.9% in 4 bars, RSI 60.7",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
