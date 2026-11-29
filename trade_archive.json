@@ -148,5 +148,30 @@
     "outcome_pct": -4.8,
     "resolved_at": "2026-11-29T12:33:11.933006+00:00",
     "notes": ""
+  },
+  {
+    "id": "bd5d050e",
+    "logged_at": "2026-11-29T17:29:49.959262+00:00",
+    "market": "CRYPTO",
+    "symbol": "AVA/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.245554,
+    "entry_high": 0.246046,
+    "stop": 0.234264,
+    "targets": [
+      0.260219,
+      0.274639
+    ],
+    "tp1": 0.260219,
+    "tp2": 0.274639,
+    "rr": 2.5,
+    "expected_pct": 11.7,
+    "confidence": 84,
+    "setup": "Momentum rally: +5.4% in 4 bars, RSI 73.4",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
