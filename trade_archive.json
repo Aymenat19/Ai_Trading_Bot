@@ -198,5 +198,80 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "da409b72",
+    "logged_at": "2026-12-01T17:59:24.575947+00:00",
+    "market": "CRYPTO",
+    "symbol": "IRENB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 16.49349,
+    "entry_high": 16.52651,
+    "stop": 15.780075,
+    "targets": [
+      17.422406,
+      18.334813
+    ],
+    "tp1": 17.422406,
+    "tp2": 18.334813,
+    "rr": 2.5,
+    "expected_pct": 11.1,
+    "confidence": 90,
+    "setup": "Momentum rally: +6.2% in 4 bars, RSI 72.3",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
+  },
+  {
+    "id": "dc4f5e4f",
+    "logged_at": "2026-12-01T17:59:24.575988+00:00",
+    "market": "CRYPTO",
+    "symbol": "ANTB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 111.09879,
+    "entry_high": 111.32121,
+    "stop": 105.826608,
+    "targets": [
+      117.93924,
+      124.66848
+    ],
+    "tp1": 117.93924,
+    "tp2": 124.66848,
+    "rr": 2.5,
+    "expected_pct": 12.1,
+    "confidence": 90,
+    "setup": "Momentum rally: +6.5% in 4 bars, RSI 70.7",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
+  },
+  {
+    "id": "5c223392",
+    "logged_at": "2026-12-01T18:34:03.906219+00:00",
+    "market": "CRYPTO",
+    "symbol": "CBRSB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 118.14174,
+    "entry_high": 118.37826,
+    "stop": 110.909877,
+    "targets": [
+      128.03,
+      143.41
+    ],
+    "tp1": 128.03,
+    "tp2": 143.41,
+    "rr": 3.42,
+    "expected_pct": 21.3,
+    "confidence": 82,
+    "setup": "Hot momentum pullback: +21.1% 24h mover, pulled back 7.6% from high",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
