@@ -173,5 +173,30 @@
     "outcome_pct": -4.6,
     "resolved_at": "2026-12-01T01:38:55.523920+00:00",
     "notes": ""
+  },
+  {
+    "id": "b7df028a",
+    "logged_at": "2026-12-01T10:47:10.070844+00:00",
+    "market": "CRYPTO",
+    "symbol": "BERA/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.086314,
+    "entry_high": 0.086486,
+    "stop": 0.079799,
+    "targets": [
+      0.0998,
+      0.118
+    ],
+    "tp1": 0.0998,
+    "tp2": 0.118,
+    "rr": 4.79,
+    "expected_pct": 36.6,
+    "confidence": 84,
+    "setup": "Hot momentum pullback: +16.8% 24h mover, pulled back 13.4% from high",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
