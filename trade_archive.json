@@ -373,5 +373,30 @@
     "outcome_pct": 10.6,
     "resolved_at": "2026-12-03T08:59:36.519248+00:00",
     "notes": ""
+  },
+  {
+    "id": "f7e82b4a",
+    "logged_at": "2026-12-03T15:56:45.503132+00:00",
+    "market": "CRYPTO",
+    "symbol": "AXTIB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 41.72823,
+    "entry_high": 41.81177,
+    "stop": 40.013661,
+    "targets": [
+      43.965423,
+      46.160847
+    ],
+    "tp1": 43.965423,
+    "tp2": 46.160847,
+    "rr": 2.5,
+    "expected_pct": 10.5,
+    "confidence": 90,
+    "setup": "Momentum rally: +10.4% in 4 bars, RSI 69.5",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
