@@ -423,5 +423,30 @@
     "outcome_pct": 6.3,
     "resolved_at": "2026-12-06T14:34:41.154435+00:00",
     "notes": ""
+  },
+  {
+    "id": "5237ad04",
+    "logged_at": "2026-12-06T15:53:57.816842+00:00",
+    "market": "CRYPTO",
+    "symbol": "MET/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.153147,
+    "entry_high": 0.153453,
+    "stop": 0.141438,
+    "targets": [
+      0.198,
+      0.2519
+    ],
+    "tp1": 0.198,
+    "tp2": 0.2519,
+    "rr": 8.31,
+    "expected_pct": 64.3,
+    "confidence": 84,
+    "setup": "Hot momentum pullback: +19.9% 24h mover, pulled back 22.6% from high",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
