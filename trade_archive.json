@@ -398,5 +398,30 @@
     "outcome_pct": -4.1,
     "resolved_at": "2026-12-04T06:31:29.720965+00:00",
     "notes": ""
+  },
+  {
+    "id": "0be64a4e",
+    "logged_at": "2026-12-06T07:22:20.550066+00:00",
+    "market": "CRYPTO",
+    "symbol": "PROM/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 4.476519,
+    "entry_high": 4.485481,
+    "stop": 4.259124,
+    "targets": [
+      4.758345,
+      5.035689
+    ],
+    "tp1": 4.758345,
+    "tp2": 5.035689,
+    "rr": 2.5,
+    "expected_pct": 12.4,
+    "confidence": 80,
+    "setup": "Momentum rally: +10.8% in 4 bars, RSI 77.3",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
