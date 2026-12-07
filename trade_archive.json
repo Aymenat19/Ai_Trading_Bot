@@ -573,5 +573,30 @@
     "outcome_pct": -6.5,
     "resolved_at": "2026-12-07T13:38:21.879330+00:00",
     "notes": ""
+  },
+  {
+    "id": "621ee0ec",
+    "logged_at": "2026-12-07T13:59:05.687888+00:00",
+    "market": "CRYPTO",
+    "symbol": "SOXSB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 52.13781,
+    "entry_high": 52.24219,
+    "stop": 49.643298,
+    "targets": [
+      55.373378,
+      58.556755
+    ],
+    "tp1": 55.373378,
+    "tp2": 58.556755,
+    "rr": 2.5,
+    "expected_pct": 12.2,
+    "confidence": 88,
+    "setup": "Momentum rally: +6.1% in 4 bars, RSI 72.2",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
