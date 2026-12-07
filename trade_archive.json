@@ -598,5 +598,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "fea2b1b8",
+    "logged_at": "2026-12-07T14:40:42.232790+00:00",
+    "market": "CRYPTO",
+    "symbol": "SKDDB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 8.11188,
+    "entry_high": 8.12812,
+    "stop": 7.800849,
+    "targets": [
+      8.518939,
+      8.917877
+    ],
+    "tp1": 8.518939,
+    "tp2": 8.917877,
+    "rr": 2.5,
+    "expected_pct": 9.8,
+    "confidence": 87,
+    "setup": "Momentum rally: +5.7% in 4 bars, RSI 73.9",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
