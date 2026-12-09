@@ -444,9 +444,9 @@
     "expected_pct": 64.3,
     "confidence": 84,
     "setup": "Hot momentum pullback: +19.9% 24h mover, pulled back 22.6% from high",
-    "outcome": "PENDING",
+    "outcome": "EXPIRED",
     "outcome_pct": null,
-    "resolved_at": null,
+    "resolved_at": "2026-12-09T15:58:19.346830+00:00",
     "notes": ""
   },
   {
@@ -719,9 +719,9 @@
     "expected_pct": 9.3,
     "confidence": 87,
     "setup": "Momentum rally: +5.6% in 4 bars, RSI 76.7",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "STOPPED_OUT",
+    "outcome_pct": -3.6,
+    "resolved_at": "2026-12-09T14:03:14.809353+00:00",
     "notes": ""
   },
   {
@@ -944,9 +944,9 @@
     "expected_pct": 27.5,
     "confidence": 85,
     "setup": "Hot momentum pullback: +33.6% 24h mover, pulled back 10.2% from high",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "STOPPED_OUT",
+    "outcome_pct": -7.0,
+    "resolved_at": "2026-12-09T12:47:15.475812+00:00",
     "notes": ""
   }
 ]
