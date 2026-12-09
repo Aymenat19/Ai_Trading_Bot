@@ -873,5 +873,55 @@
     "outcome_pct": 4.5,
     "resolved_at": "2026-12-09T08:18:43.319750+00:00",
     "notes": ""
+  },
+  {
+    "id": "8923850f",
+    "logged_at": "2026-12-09T10:49:35.576974+00:00",
+    "market": "CRYPTO",
+    "symbol": "WOO/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 0.0096,
+    "entry_high": 0.00962,
+    "stop": 0.009227,
+    "targets": [
+      0.010089,
+      0.010567
+    ],
+    "tp1": 0.010089,
+    "tp2": 0.010567,
+    "rr": 2.5,
+    "expected_pct": 10.0,
+    "confidence": 88,
+    "setup": "Momentum rally: +9.3% in 4 bars, RSI 77.1",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
+  },
+  {
+    "id": "c5758bb2",
+    "logged_at": "2026-12-09T10:54:46.560742+00:00",
+    "market": "CRYPTO",
+    "symbol": "RIF/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 0.037462,
+    "entry_high": 0.037537,
+    "stop": 0.036024,
+    "targets": [
+      0.039346,
+      0.041191
+    ],
+    "tp1": 0.039346,
+    "tp2": 0.041191,
+    "rr": 2.5,
+    "expected_pct": 9.8,
+    "confidence": 87,
+    "setup": "Momentum rally: +5.0% in 4 bars, RSI 68.9",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
