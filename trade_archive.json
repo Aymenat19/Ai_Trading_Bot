@@ -769,9 +769,9 @@
     "expected_pct": 38.0,
     "confidence": 84,
     "setup": "Hot momentum pullback: +20.8% 24h mover, pulled back 14.1% from high",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "HIT_TP1",
+    "outcome_pct": 16.5,
+    "resolved_at": "2026-12-09T01:30:00.323987+00:00",
     "notes": ""
   },
   {
