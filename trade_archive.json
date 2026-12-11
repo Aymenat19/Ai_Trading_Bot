@@ -1023,5 +1023,30 @@
     "outcome_pct": 11.6,
     "resolved_at": "2026-12-10T18:12:36.776570+00:00",
     "notes": ""
+  },
+  {
+    "id": "9b2c4a14",
+    "logged_at": "2026-12-11T09:27:29.520835+00:00",
+    "market": "CRYPTO",
+    "symbol": "MAV/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 0.006064,
+    "entry_high": 0.006076,
+    "stop": 0.00582,
+    "targets": [
+      0.006383,
+      0.006696
+    ],
+    "tp1": 0.006383,
+    "tp2": 0.006696,
+    "rr": 2.5,
+    "expected_pct": 10.3,
+    "confidence": 87,
+    "setup": "Momentum rally: +5.4% in 4 bars, RSI 74.3",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
