@@ -1098,5 +1098,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "8bf7531c",
+    "logged_at": "2026-12-11T10:40:47.963131+00:00",
+    "market": "CRYPTO",
+    "symbol": "OPN/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.028172,
+    "entry_high": 0.028228,
+    "stop": 0.026998,
+    "targets": [
+      0.029703,
+      0.031206
+    ],
+    "tp1": 0.029703,
+    "tp2": 0.031206,
+    "rr": 2.5,
+    "expected_pct": 10.7,
+    "confidence": 90,
+    "setup": "Momentum rally: +11.0% in 4 bars, RSI 75.7",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
