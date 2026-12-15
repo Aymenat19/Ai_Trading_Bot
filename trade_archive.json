@@ -1198,5 +1198,30 @@
     "outcome_pct": 11.9,
     "resolved_at": "2026-12-12T23:32:03.667658+00:00",
     "notes": ""
+  },
+  {
+    "id": "5880dff7",
+    "logged_at": "2026-12-15T09:58:03.594324+00:00",
+    "market": "CRYPTO",
+    "symbol": "FRAX/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 0.183416,
+    "entry_high": 0.183784,
+    "stop": 0.176373,
+    "targets": [
+      0.192634,
+      0.201669
+    ],
+    "tp1": 0.192634,
+    "tp2": 0.201669,
+    "rr": 2.5,
+    "expected_pct": 9.8,
+    "confidence": 90,
+    "setup": "Momentum rally: +10.8% in 4 bars, RSI 74.5",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
