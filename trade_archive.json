@@ -1223,5 +1223,30 @@
     "outcome_pct": 5.0,
     "resolved_at": "2026-12-15T11:10:57.645438+00:00",
     "notes": ""
+  },
+  {
+    "id": "b809412b",
+    "logged_at": "2026-12-16T02:54:14.247198+00:00",
+    "market": "CRYPTO",
+    "symbol": "LTC/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 42.61734,
+    "entry_high": 42.70266,
+    "stop": 41.196641,
+    "targets": [
+      44.489198,
+      46.318396
+    ],
+    "tp1": 44.489198,
+    "tp2": 46.318396,
+    "rr": 2.5,
+    "expected_pct": 8.6,
+    "confidence": 79,
+    "setup": "Momentum rally: +5.5% in 4 bars, RSI 77.7",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
