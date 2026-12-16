@@ -1273,5 +1273,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "09187a9d",
+    "logged_at": "2026-12-16T07:42:13.969341+00:00",
+    "market": "CRYPTO",
+    "symbol": "MUBARAK/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.027782,
+    "entry_high": 0.027838,
+    "stop": 0.026696,
+    "targets": [
+      0.029203,
+      0.030595
+    ],
+    "tp1": 0.029203,
+    "tp2": 0.030595,
+    "rr": 2.5,
+    "expected_pct": 10.0,
+    "confidence": 79,
+    "setup": "Momentum rally: +5.2% in 4 bars, RSI 71.2",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
