@@ -1294,9 +1294,9 @@
     "expected_pct": 10.0,
     "confidence": 79,
     "setup": "Momentum rally: +5.2% in 4 bars, RSI 71.2",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "STOPPED_OUT",
+    "outcome_pct": -3.9,
+    "resolved_at": "2026-12-16T12:51:58.052273+00:00",
     "notes": ""
   }
 ]
