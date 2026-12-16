@@ -1373,5 +1373,30 @@
     "outcome_pct": 4.7,
     "resolved_at": "2026-12-16T16:04:25.051474+00:00",
     "notes": ""
+  },
+  {
+    "id": "93559005",
+    "logged_at": "2026-12-16T18:55:40.324373+00:00",
+    "market": "CRYPTO",
+    "symbol": "FLOKI/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 1.5e-05,
+    "entry_high": 1.5e-05,
+    "stop": 1.5e-05,
+    "targets": [
+      1.6e-05,
+      1.7e-05
+    ],
+    "tp1": 1.6e-05,
+    "tp2": 1.7e-05,
+    "rr": 2.5,
+    "expected_pct": 10.2,
+    "confidence": 84,
+    "setup": "Momentum rally: +5.9% in 4 bars, RSI 72.5",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
