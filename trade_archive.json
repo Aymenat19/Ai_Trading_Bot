@@ -1248,5 +1248,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "360fff6e",
+    "logged_at": "2026-12-16T05:42:09.805730+00:00",
+    "market": "CRYPTO",
+    "symbol": "TRUMP/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.820179,
+    "entry_high": 0.821821,
+    "stop": 0.787443,
+    "targets": [
+      0.862946,
+      0.904892
+    ],
+    "tp1": 0.862946,
+    "tp2": 0.904892,
+    "rr": 2.5,
+    "expected_pct": 10.2,
+    "confidence": 80,
+    "setup": "Momentum rally: +6.2% in 4 bars, RSI 76.4",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
