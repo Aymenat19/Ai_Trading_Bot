@@ -1398,5 +1398,30 @@
     "outcome_pct": 0.0,
     "resolved_at": "2026-12-16T19:42:21.030423+00:00",
     "notes": ""
+  },
+  {
+    "id": "f66df998",
+    "logged_at": "2026-12-16T20:57:29.040279+00:00",
+    "market": "CRYPTO",
+    "symbol": "MUUB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 15.45453,
+    "entry_high": 15.48547,
+    "stop": 14.81486,
+    "targets": [
+      16.288925,
+      17.107851
+    ],
+    "tp1": 16.288925,
+    "tp2": 17.107851,
+    "rr": 2.5,
+    "expected_pct": 10.6,
+    "confidence": 88,
+    "setup": "Momentum rally: +6.5% in 4 bars, RSI 76.0",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
