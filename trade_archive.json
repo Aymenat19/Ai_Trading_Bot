@@ -1323,5 +1323,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "9016d265",
+    "logged_at": "2026-12-16T14:41:26.692362+00:00",
+    "market": "CRYPTO",
+    "symbol": "SHAZB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 25.72425,
+    "entry_high": 25.77575,
+    "stop": 24.919978,
+    "targets": [
+      26.787527,
+      27.825054
+    ],
+    "tp1": 26.787527,
+    "tp2": 27.825054,
+    "rr": 2.5,
+    "expected_pct": 8.1,
+    "confidence": 90,
+    "setup": "Momentum rally: +6.2% in 4 bars, RSI 76.8",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
