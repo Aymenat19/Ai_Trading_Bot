@@ -1348,5 +1348,30 @@
     "outcome_pct": -3.1,
     "resolved_at": "2026-12-16T15:02:11.230032+00:00",
     "notes": ""
+  },
+  {
+    "id": "9a0264ae",
+    "logged_at": "2026-12-16T15:17:43.825057+00:00",
+    "market": "CRYPTO",
+    "symbol": "RVN/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 0.000591,
+    "entry_high": 0.000593,
+    "stop": 0.00057,
+    "targets": [
+      0.000619,
+      0.000647
+    ],
+    "tp1": 0.000619,
+    "tp2": 0.000647,
+    "rr": 2.5,
+    "expected_pct": 9.2,
+    "confidence": 90,
+    "setup": "Momentum rally: +6.9% in 4 bars, RSI 75.9",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
