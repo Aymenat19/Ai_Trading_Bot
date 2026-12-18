@@ -1473,5 +1473,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "a15ff7d8",
+    "logged_at": "2026-12-18T00:24:27.383645+00:00",
+    "market": "CRYPTO",
+    "symbol": "EGLD/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 2.301696,
+    "entry_high": 2.306304,
+    "stop": 2.243154,
+    "targets": [
+      2.452,
+      2.69
+    ],
+    "tp1": 2.452,
+    "tp2": 2.69,
+    "rr": 6.34,
+    "expected_pct": 16.8,
+    "confidence": 77,
+    "setup": "Hot momentum pullback: +29.9% 24h mover, pulled back 6.0% from high",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
