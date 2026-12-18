@@ -1498,5 +1498,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "dcd658bc",
+    "logged_at": "2026-12-18T00:55:39.769506+00:00",
+    "market": "CRYPTO",
+    "symbol": "SOXLB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 42.41754,
+    "entry_high": 42.50246,
+    "stop": 40.297719,
+    "targets": [
+      45.74,
+      50.68
+    ],
+    "tp1": 45.74,
+    "tp2": 50.68,
+    "rr": 3.8,
+    "expected_pct": 19.4,
+    "confidence": 76,
+    "setup": "Hot momentum pullback: +15.8% 24h mover, pulled back 7.2% from high",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
