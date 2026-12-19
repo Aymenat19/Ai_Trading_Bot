@@ -1519,9 +1519,9 @@
     "expected_pct": 19.4,
     "confidence": 76,
     "setup": "Hot momentum pullback: +15.8% 24h mover, pulled back 7.2% from high",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "HIT_TP1",
+    "outcome_pct": 7.8,
+    "resolved_at": "2026-12-19T07:47:09.512403+00:00",
     "notes": ""
   },
   {
@@ -1572,6 +1572,31 @@
     "outcome": "HIT_TP1",
     "outcome_pct": 5.5,
     "resolved_at": "2026-12-18T09:08:23.316021+00:00",
+    "notes": ""
+  },
+  {
+    "id": "bf90e861",
+    "logged_at": "2026-12-18T19:53:05.727722+00:00",
+    "market": "CRYPTO",
+    "symbol": "MET/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.167632,
+    "entry_high": 0.167968,
+    "stop": 0.161367,
+    "targets": [
+      0.175841,
+      0.183883
+    ],
+    "tp1": 0.175841,
+    "tp2": 0.183883,
+    "rr": 2.5,
+    "expected_pct": 9.6,
+    "confidence": 87,
+    "setup": "Momentum rally: +5.8% in 4 bars, RSI 74.8",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
     "notes": ""
   }
 ]
