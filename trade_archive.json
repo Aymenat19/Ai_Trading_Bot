@@ -1644,9 +1644,9 @@
     "expected_pct": 11.4,
     "confidence": 82,
     "setup": "Momentum rally: +6.1% in 4 bars, RSI 72.0",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "STOPPED_OUT",
+    "outcome_pct": -4.5,
+    "resolved_at": "2026-12-20T09:33:23.706133+00:00",
     "notes": ""
   },
   {
@@ -1669,9 +1669,9 @@
     "expected_pct": 11.8,
     "confidence": 80,
     "setup": "Momentum rally: +7.6% in 4 bars, RSI 77.4",
-    "outcome": "PENDING",
-    "outcome_pct": null,
-    "resolved_at": null,
+    "outcome": "STOPPED_OUT",
+    "outcome_pct": -4.6,
+    "resolved_at": "2026-12-20T09:33:24.037529+00:00",
     "notes": ""
   }
 ]
