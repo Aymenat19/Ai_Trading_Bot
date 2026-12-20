@@ -1798,5 +1798,30 @@
     "outcome_pct": -3.6,
     "resolved_at": "2026-12-20T18:12:16.662833+00:00",
     "notes": ""
+  },
+  {
+    "id": "138c70c6",
+    "logged_at": "2026-12-20T18:48:52.044020+00:00",
+    "market": "CRYPTO",
+    "symbol": "ALGO/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.115285,
+    "entry_high": 0.115515,
+    "stop": 0.110685,
+    "targets": [
+      0.121294,
+      0.127187
+    ],
+    "tp1": 0.121294,
+    "tp2": 0.127187,
+    "rr": 2.5,
+    "expected_pct": 10.2,
+    "confidence": 88,
+    "setup": "Momentum rally: +8.6% in 4 bars, RSI 72.5",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
