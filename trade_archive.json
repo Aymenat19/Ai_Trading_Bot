@@ -1848,5 +1848,30 @@
     "outcome_pct": -3.0,
     "resolved_at": "2026-12-21T12:06:47.893840+00:00",
     "notes": ""
+  },
+  {
+    "id": "4935d90b",
+    "logged_at": "2026-12-21T14:10:06.226923+00:00",
+    "market": "CRYPTO",
+    "symbol": "ROBO/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.002537,
+    "entry_high": 0.002543,
+    "stop": 0.002442,
+    "targets": [
+      0.002663,
+      0.002785
+    ],
+    "tp1": 0.002663,
+    "tp2": 0.002785,
+    "rr": 2.5,
+    "expected_pct": 9.7,
+    "confidence": 88,
+    "setup": "Momentum rally: +7.6% in 4 bars, RSI 72.5",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
