@@ -1973,5 +1973,55 @@
     "outcome_pct": -4.3,
     "resolved_at": "2026-12-22T13:04:03.172791+00:00",
     "notes": ""
+  },
+  {
+    "id": "b298bd19",
+    "logged_at": "2026-12-22T22:19:42.045411+00:00",
+    "market": "CRYPTO",
+    "symbol": "MSTRB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 65.8341,
+    "entry_high": 65.9659,
+    "stop": 63.277233,
+    "targets": [
+      69.178458,
+      72.456916
+    ],
+    "tp1": 69.178458,
+    "tp2": 72.456916,
+    "rr": 2.5,
+    "expected_pct": 9.9,
+    "confidence": 80,
+    "setup": "Momentum rally: +13.3% in 4 bars, RSI 75.7",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
+  },
+  {
+    "id": "c98ae8b3",
+    "logged_at": "2026-12-22T22:24:51.684846+00:00",
+    "market": "CRYPTO",
+    "symbol": "ETC/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 5.12487,
+    "entry_high": 5.13513,
+    "stop": 4.999157,
+    "targets": [
+      5.293554,
+      5.457108
+    ],
+    "tp1": 5.293554,
+    "tp2": 5.457108,
+    "rr": 2.5,
+    "expected_pct": 6.4,
+    "confidence": 80,
+    "setup": "Momentum rally: +7.1% in 4 bars, RSI 72.5",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
