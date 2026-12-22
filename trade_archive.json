@@ -1898,5 +1898,30 @@
     "outcome_pct": 4.7,
     "resolved_at": "2026-12-22T04:19:26.659634+00:00",
     "notes": ""
+  },
+  {
+    "id": "87f9f481",
+    "logged_at": "2026-12-22T10:44:52.551968+00:00",
+    "market": "CRYPTO",
+    "symbol": "WLD/USDT",
+    "action": "BUY",
+    "exchange": "Binance, Kraken",
+    "entry_low": 0.258441,
+    "entry_high": 0.258959,
+    "stop": 0.247807,
+    "targets": [
+      0.272316,
+      0.285932
+    ],
+    "tp1": 0.272316,
+    "tp2": 0.285932,
+    "rr": 2.5,
+    "expected_pct": 10.5,
+    "confidence": 88,
+    "setup": "Momentum rally: +7.6% in 4 bars, RSI 77.4",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
