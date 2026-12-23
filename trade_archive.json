@@ -2098,5 +2098,30 @@
     "outcome_pct": null,
     "resolved_at": null,
     "notes": ""
+  },
+  {
+    "id": "36db8928",
+    "logged_at": "2026-12-23T02:44:12.511170+00:00",
+    "market": "CRYPTO",
+    "symbol": "CYPHB/USDT",
+    "action": "BUY",
+    "exchange": "Binance",
+    "entry_low": 11.01897,
+    "entry_high": 11.04103,
+    "stop": 10.728833,
+    "targets": [
+      12.82,
+      14.72
+    ],
+    "tp1": 12.82,
+    "tp2": 14.72,
+    "rr": 12.25,
+    "expected_pct": 33.5,
+    "confidence": 76,
+    "setup": "Hot momentum pullback: +17.8% 24h mover, pulled back 14.0% from high",
+    "outcome": "PENDING",
+    "outcome_pct": null,
+    "resolved_at": null,
+    "notes": ""
   }
 ]
